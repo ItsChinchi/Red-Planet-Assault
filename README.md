@@ -1,6 +1,6 @@
 # Red Planet Assault — Unreal Engine 5
 
-A top-down sci-fi shooter built with Blueprints in Unreal Engine 5 as part of a GameDev.tv course, where the player controls a space marine on Mars and fights against hostile turrets and enemies.
+A top-down sci-fi shooter built with Blueprints in Unreal Engine 5 where the player controls a space marine on Mars and fights against hostile turrets and enemies.
 
 ## 🎮 Gameplay
 
