@@ -3,7 +3,7 @@
 A top-down sci-fi shooter built with Blueprints in Unreal Engine 5 where the player controls a space marine on Mars and fights against hostile turrets and enemies.
 
 ## 🎮 Gameplay
-
+https://drive.google.com/file/d/13pSpzx_1W577SlV8Smdx6yAAxmFScRSZ/view?usp=sharing
 
 ## ✨ Features
 
@@ -48,4 +48,4 @@ A top-down sci-fi shooter built with Blueprints in Unreal Engine 5 where the pla
 * Blueprints (Visual Scripting)
 
 ## 📸 Screenshots
-
+<img width="1467" height="856" alt="Screenshot 2026-03-18 185430" src="https://github.com/user-attachments/assets/e5f38d84-65ea-4a8a-b084-fe07ae5a75bc" />
